@@ -1,6 +1,9 @@
 ## National Contest Problem Setting:
 I started as a problem setter and judge of national contests since January, 2020. So far I have created the following problems:
 
+#### ICPC IUBAT ASIA DHAKA REGIONAL 2026 ONLINE PRELIMINARY CONTEST ([Contest Link](https://bapsoj.org/contests/icpc-26-preli))
+1. [The Rubber Stamp](https://bapsoj.org/contests/icpc-26-preli/problems/B) ([Drive Link](https://drive.google.com/file/d/1tuXOwmT2W2w19eb7MmK0ma9cSrdtxGQi/view?usp=sharing))
+
 #### NSUCEC CYBERNAUTS IUPC 2026 ([Contest Link](https://bapsoj.org/contests/nsucec-cybernauts-iupc-2026))
 1. [Min-XOR MST](https://bapsoj.org/contests/nsucec-cybernauts-iupc-2026/problems/E) ([Drive Link](https://drive.google.com/file/d/1hqPe9e08kHL3dz8YZEvLD9uyLwmSfNJR/view?usp=sharing))
 
